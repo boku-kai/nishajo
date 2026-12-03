@@ -1,0 +1,40 @@
+{
+ "id": "w198",
+ "repo": "nishajo",
+ "repository": "https://github.com/boku-kai/nishajo",
+ "title": "二謝帖",
+ "writer": "王羲之",
+ "script": "草書",
+ "era": "東晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 14,
+  "books": [
+   {
+    "book": "二謝帖 (1946 年の複製)",
+    "year": "1946",
+    "source": "https://dl.ndl.go.jp/pid/1140485",
+    "holder": "国立国会図書館",
+    "count": 14,
+    "scripts": {
+     "草書": 14
+    }
+   }
+  ]
+ },
+ "card": {
+  "file": "card.jpg",
+  "source": "https://dl.ndl.go.jp/pid/1140485/1/6",
+  "license": "保護期間満了 (インターネット公開)",
+  "artist": "",
+  "credit": "国立国会図書館デジタルコレクション"
+ }
+}
